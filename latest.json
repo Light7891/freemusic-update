@@ -1,8 +1,8 @@
 {
   "versionCode": 114,
   "versionName": "3.19.5",
-  "url": "https://aka.doubaocdn.com/s/p3PWNPRGOl",
-  "notes": "修复「检查更新」点击后像没反应：更新检测改为多镜像并行竞速，7 秒内必出结果；点击立刻弹出检查框，不再只闪一个提示。\n增加 GitHub API 兑底源并穿透 CDN 缓存，避免刚发版却提示「已是最新」；失败时会显示具体原因。",
+  "url": "https://aka.doubaocdn.com/s/i3l154Ueo9",
+  "notes": "修复「检查更新」点击后像没反应：更新改为多镜像并行检测，窗口内取最高版本号，7 秒内必出结果。\n点击立刻弹出「正在检查更新」框；失败时展示具体原因。",
   "size": 220116,
   "publishedAt": "2026-12-31"
 }
