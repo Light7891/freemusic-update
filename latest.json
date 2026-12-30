@@ -1,8 +1,8 @@
 {
-  "versionCode": 113,
-  "versionName": "3.19.4",
-  "url": "https://aka.doubaocdn.com/s/kEFG2Ykp8G",
-  "notes": "新增应用内更新：启动自动检测，也可在「我的 - 检查更新」手动检测；发现新版本可在应用内带进度条下载并直接安装。\n音乐列表改为与排行榜一致的简洁行样式（无序号），长按歌曲可删除。",
+  "versionCode": 114,
+  "versionName": "3.19.5",
+  "url": "https://aka.doubaocdn.com/s/UdlBFcKUfX",
+  "notes": "修复「检查更新」点击后像没反应：更新检测改为多镜像并行竞速，7 秒内必出结果；点击立刻弹出检查框，不再只闪一个提示。\n失败时会显示具体原因，方便反馈。",
   "size": 220116,
   "publishedAt": "2026-12-31"
 }
