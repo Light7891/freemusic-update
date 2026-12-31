@@ -1,8 +1,8 @@
 {
-  "versionCode": 130,
-  "versionName": "3.19.21",
-  "url": "https://aka.doubaocdn.com/s/8RxZKIjIae",
-  "notes": "启动动画的黑胶与唱针改为与播放页完全一致：同一套盘面纹理、深色厂牌标签、金属轴孔和 arm_needle 唱针素材，唱针保留落针动画。",
-  "size": 232404,
+  "versionCode": 131,
+  "versionName": "3.19.22",
+  "url": "https://aka.doubaocdn.com/s/jcrxp21IZq",
+  "notes": "修复启动页红标与碟片轮廓；更新检测完成前不再自动进入，超过 8 秒可点击底部按钮手动进入。",
+  "size": 236500,
   "publishedAt": "2027-01-01"
 }
