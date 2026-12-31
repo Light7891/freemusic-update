@@ -1,8 +1,8 @@
 {
-  "versionCode": 127,
-  "versionName": "3.19.18",
-  "url": "https://aka.doubaocdn.com/s/dzqG9jqDyT",
-  "notes": "修复企鹅搜索无结果：并发尝试 QQ 完整搜索与智能提示接口，Meting 搜索同时竞速；搜索和结果渲染异常转为页内提示，避免直接闪退。",
-  "size": 224212,
+  "versionCode": 129,
+  "versionName": "3.19.20",
+  "url": "https://aka.doubaocdn.com/s/CqMALVjXVK",
+  "notes": "新增启动动画：星夜起手、金色种子、星尘螺旋内收、黑胶盘体淡入、唱针落针、片名逐字浮现，全程约 2 秒。启动时并行检查更新：已是最新版本直接进入；有新版本在动画结束后提示，可选立即更新或先进入，同一版本 6 小时内不再打扰。",
+  "size": 232404,
   "publishedAt": "2026-12-31"
 }
