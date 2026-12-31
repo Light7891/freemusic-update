@@ -1,8 +1,8 @@
 {
-  "versionCode": 129,
-  "versionName": "3.19.20",
-  "url": "https://aka.doubaocdn.com/s/CqMALVjXVK",
-  "notes": "新增启动动画：星夜起手、金色种子、星尘螺旋内收、黑胶盘体淡入、唱针落针、片名逐字浮现，全程约 2 秒。启动时并行检查更新：已是最新版本直接进入；有新版本在动画结束后提示，可选立即更新或先进入，同一版本 6 小时内不再打扰。",
+  "versionCode": 130,
+  "versionName": "3.19.21",
+  "url": "https://aka.doubaocdn.com/s/8RxZKIjIae",
+  "notes": "启动动画的黑胶与唱针改为与播放页完全一致：同一套盘面纹理、深色厂牌标签、金属轴孔和 arm_needle 唱针素材，唱针保留落针动画。",
   "size": 232404,
-  "publishedAt": "2026-12-31"
+  "publishedAt": "2027-01-01"
 }
