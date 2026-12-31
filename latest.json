@@ -1,8 +1,8 @@
 {
-  "versionCode": 131,
-  "versionName": "3.19.22",
-  "url": "https://aka.doubaocdn.com/s/jcrxp21IZq",
-  "notes": "修复启动页红标与碟片轮廓；更新检测完成前不再自动进入，超过 8 秒可点击底部按钮手动进入。",
-  "size": 236500,
+  "versionCode": 132,
+  "versionName": "3.19.23",
+  "url": "https://aka.doubaocdn.com/s/9GYTGuX4Lh",
+  "notes": "播放器无歌曲或无封面时，碟片中心同步显示红色厂牌标签；修复标签被画笔透明度压暗的问题。",
+  "size": 232404,
   "publishedAt": "2027-01-01"
 }
