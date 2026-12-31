@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "3.19.15",
-  "url": "https://aka.doubaocdn.com/s/QeErX6gxj1",
-  "notes": "搜索页更新：1) 搜索框下方新增综合、网易云、Meting、企鹅音源切换；2) 可手动指定企鹅搜索，企鹅取址和歌词仍走 Meting；3) 保留 GD 移除、断网诊断修复和弱网恢复时间窗。",
+  "versionCode": 125,
+  "versionName": "3.19.16",
+  "url": "https://aka.doubaocdn.com/s/lGkXBUEAuU",
+  "notes": "企鹅搜索调整：1) 优先请求 Meting 的 server=tencent&type=search；2) 兼容 Meting 返回的歌曲ID、歌手数组、封面和临时取址链接；3) Meting 无结果时再回退 QQ 公开搜索；4) 保留搜索页音源切换、断网诊断和弱网恢复修复。",
   "size": 220116,
   "publishedAt": "2026-12-31"
 }
