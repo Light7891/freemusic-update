@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "3.19.14",
-  "url": "https://aka.doubaocdn.com/s/3kuviHqnu4",
-  "notes": "音源、诊断与弱网恢复更新：1) 移除 GD 聚合源及相关播放、下载、诊断说明；2) 主力保留网易云与 Meting，并新增企鹅音乐搜索，企鹅取址和歌词走 Meting；3) 网络诊断先检查系统网络，断网或 0 个音源成功时不再误报通过；4) 弱网断流增加 12 秒恢复宽限与退避重试，成功后断点续播；5) 旧收藏中的 GD 字段会自动忽略。",
+  "versionCode": 124,
+  "versionName": "3.19.15",
+  "url": "https://aka.doubaocdn.com/s/QeErX6gxj1",
+  "notes": "搜索页更新：1) 搜索框下方新增综合、网易云、Meting、企鹅音源切换；2) 可手动指定企鹅搜索，企鹅取址和歌词仍走 Meting；3) 保留 GD 移除、断网诊断修复和弱网恢复时间窗。",
   "size": 220116,
   "publishedAt": "2026-12-31"
 }
