@@ -1,8 +1,8 @@
 {
-  "versionCode": 126,
-  "versionName": "3.19.17",
-  "url": "https://aka.doubaocdn.com/s/jbILEG10Cc",
-  "notes": "修复企鹅搜索无结果：启用可用的 QQ 搜索端点并增加智能提示兜底；Meting 与 QQ 搜索并发竞速；搜索异常转为页内提示，避免直接闪退。",
+  "versionCode": 127,
+  "versionName": "3.19.18",
+  "url": "https://aka.doubaocdn.com/s/dzqG9jqDyT",
+  "notes": "修复企鹅搜索无结果：并发尝试 QQ 完整搜索与智能提示接口，Meting 搜索同时竞速；搜索和结果渲染异常转为页内提示，避免直接闪退。",
   "size": 224212,
   "publishedAt": "2026-12-31"
 }
