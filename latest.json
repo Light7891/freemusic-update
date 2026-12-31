@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "3.19.16",
-  "url": "https://aka.doubaocdn.com/s/lGkXBUEAuU",
-  "notes": "企鹅搜索调整：1) 优先请求 Meting 的 server=tencent&type=search；2) 兼容 Meting 返回的歌曲ID、歌手数组、封面和临时取址链接；3) Meting 无结果时再回退 QQ 公开搜索；4) 保留搜索页音源切换、断网诊断和弱网恢复修复。",
-  "size": 220116,
+  "versionCode": 126,
+  "versionName": "3.19.17",
+  "url": "https://aka.doubaocdn.com/s/jbILEG10Cc",
+  "notes": "修复企鹅搜索无结果：启用可用的 QQ 搜索端点并增加智能提示兜底；Meting 与 QQ 搜索并发竞速；搜索异常转为页内提示，避免直接闪退。",
+  "size": 224212,
   "publishedAt": "2026-12-31"
 }
