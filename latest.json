@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "3.19.9",
-  "url": "https://aka.doubaocdn.com/s/MmWhMo1SNc",
-  "notes": "按反馈撤下星环碟片纹理与金色控件，恢复经典黑胶唱片、白色播放键与原有压层；重做未播放/无封面时的中心标签：深色厂牌圆标、双层发丝环、柔和徽记光与更清晰的音符，音符与中轴孔错开，不再糊成白斑。",
+  "versionCode": 119,
+  "versionName": "3.19.10",
+  "url": "https://aka.doubaocdn.com/s/FoqzRPf0P8",
+  "notes": "修复封面取色串到其他页面的问题：封面模糊染色现在只保留在播放页；排行榜、音乐列表、搜索、我的等页面在播放时也固定使用默认中性星空背景，不再被当前封面的暖棕色调染脏。",
   "size": 220116,
   "publishedAt": "2026-12-31"
 }
