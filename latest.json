@@ -1,9 +1,9 @@
 {
-  "versionCode": 142,
-  "versionName": "3.19.33",
-  "url": "https://aka.doubaocdn.com/s/peIq6T79HG",
-  "notes": "修复企鹅源不可用：搜索走智能联想兜底，播放优先 QQ 官方直链、歌词直取；VIP 独家歌曲仍受版权限制，不会误播试听片段。",
-  "size": 240596,
-  "sha256": "00169a71c382dbd6f8806569a55f250f6ac1684c47dcb95d3be1936fe1bc55e3",
+  "versionCode": 143,
+  "versionName": "3.19.34",
+  "url": "https://aka.doubaocdn.com/s/46EfzUyjLG",
+  "notes": "新增咪咕音乐音源：支持搜索、完整音频取址、歌词与封面，接入综合搜索、下载、网络诊断和跨源合并；强化歌名/歌手/专辑/时长/字节数与残片校验。保留企鹅官方 vkey 取址及旧收藏/历史兼容。",
+  "size": 244692,
+  "sha256": "0a53fabc68a78f694dba45ab2c885daa99a92c3fbd77cb2d057e691478515392",
   "publishedAt": "2027-01-01"
 }
