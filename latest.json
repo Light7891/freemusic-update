@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "3.19.29",
-  "url": "https://aka.doubaocdn.com/s/tbe2iitnXk",
-  "notes": "恢复“关于作者”原有介绍；精简协议说明；弹窗高度随内容自适应，邮箱与协议可直接点击。",
+  "versionCode": 139,
+  "versionName": "3.19.30",
+  "url": "https://aka.doubaocdn.com/s/iBYRYkOTsx",
+  "notes": "优化搜索竞速与跨源补位；空结果不再误熔断；更新检测更快收尾并减少慢连接等待。",
   "size": 240596,
   "publishedAt": "2027-01-01"
 }
