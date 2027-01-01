@@ -1,8 +1,9 @@
 {
-  "versionCode": 140,
-  "versionName": "3.19.31",
-  "url": "https://aka.doubaocdn.com/s/MuR3nLQyzS",
-  "notes": "彻底移除试听/VIP 较多的酷我线路；仅保留网易云、Meting、企鹅，并优化三源竞速与网络诊断。",
+  "versionCode": 141,
+  "versionName": "3.19.32",
+  "url": "https://aka.doubaocdn.com/s/bezWoRfkr8",
+  "notes": "修复排行榜第 10 首之后只播 30~45 秒试听片段：网易取址与 Meting 镜像的试听残片在取址阶段就被拦掉，会员歌自动走完整音源；榜单补齐完整时长，试听守卫真正生效。",
   "size": 236500,
+  "sha256": "a9b5291266923d7d6913119dc0fc0119f3bd5482ed1870e98c9d2f6cc18d6100",
   "publishedAt": "2027-01-01"
 }
