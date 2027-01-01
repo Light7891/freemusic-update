@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "3.19.30",
-  "url": "https://aka.doubaocdn.com/s/iBYRYkOTsx",
-  "notes": "优化搜索竞速与跨源补位；空结果不再误熔断；更新检测更快收尾并减少慢连接等待。",
-  "size": 240596,
+  "versionCode": 140,
+  "versionName": "3.19.31",
+  "url": "https://aka.doubaocdn.com/s/MuR3nLQyzS",
+  "notes": "彻底移除试听/VIP 较多的酷我线路；仅保留网易云、Meting、企鹅，并优化三源竞速与网络诊断。",
+  "size": 236500,
   "publishedAt": "2027-01-01"
 }
