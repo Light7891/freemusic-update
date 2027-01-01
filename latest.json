@@ -1,8 +1,8 @@
 {
-  "versionCode": 133,
-  "versionName": "3.19.24",
-  "url": "https://aka.doubaocdn.com/s/1Nar9Dx8dw",
-  "notes": "优化播放页歌词与背景融合，弱化制作信息并增强当前歌词；恢复圆形按键和控制台的液态玻璃高光、描边与投影。",
+  "versionCode": 134,
+  "versionName": "3.19.25",
+  "url": "https://aka.doubaocdn.com/s/2PUnQ5nkX0",
+  "notes": "修复取址时被歌词和文件探测拖慢的问题；临时缓存改为开启后缓存稳定播放的歌曲；优化设置项高度与说明，新增作者邮箱，协议需滑到底后勾选，并可在设置中再次查看。",
   "size": 236500,
   "publishedAt": "2027-01-01"
 }
