@@ -1,8 +1,8 @@
 {
-  "versionCode": 135,
-  "versionName": "3.19.26",
-  "url": "https://aka.doubaocdn.com/s/ObzgTD9V4l",
-  "notes": "修正“关于作者”信息层级：联系邮箱和用户协议入口收入关于作者页，协议名称使用蓝色可点击样式；设置首页不再单独展示这两项。",
-  "size": 236500,
+  "versionCode": 136,
+  "versionName": "3.19.27",
+  "url": "https://aka.doubaocdn.com/s/MobVekUoVP",
+  "notes": "恢复“关于作者”文字介绍页；邮箱直接写在正文中，点击邮箱或所在段落可复制；软件说明中的联系邮箱段落也可复制；协议名称可再次打开完整条款。",
+  "size": 240596,
   "publishedAt": "2027-01-01"
 }
