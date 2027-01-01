@@ -1,9 +1,9 @@
 {
-  "versionCode": 143,
-  "versionName": "3.19.34",
-  "url": "https://aka.doubaocdn.com/s/46EfzUyjLG",
-  "notes": "新增咪咕音乐音源：支持搜索、完整音频取址、歌词与封面，接入综合搜索、下载、网络诊断和跨源合并；强化歌名/歌手/专辑/时长/字节数与残片校验。保留企鹅官方 vkey 取址及旧收藏/历史兼容。",
-  "size": 244692,
-  "sha256": "0a53fabc68a78f694dba45ab2c885daa99a92c3fbd77cb2d057e691478515392",
+  "versionCode": 144,
+  "versionName": "3.19.35",
+  "url": "https://aka.doubaocdn.com/s/37SRAhrV6l",
+  "notes": "彻底移除QQ（企鹅）在线音源及其搜索/取址/歌词/下载/诊断链路，仅保留网易云、Meting、咪咕三源竞速；咪咕可播放周杰伦等网易无版权歌曲（实测完整音频）。旧QQ收藏/历史/缓存的稳定ID与数据保留，覆盖安装不重复、不丢缓存，但不再请求QQ。全量77项测试通过。",
+  "size": 236500,
+  "sha256": "7bdd3a579f25aed60afd6bbbc8006a8a3a8263c4184056f28617c552e46c6e47",
   "publishedAt": "2027-01-01"
 }
