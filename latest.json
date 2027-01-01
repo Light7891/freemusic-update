@@ -1,8 +1,8 @@
 {
-  "versionCode": 132,
-  "versionName": "3.19.23",
-  "url": "https://aka.doubaocdn.com/s/9GYTGuX4Lh",
-  "notes": "播放器无歌曲或无封面时，碟片中心同步显示红色厂牌标签；修复标签被画笔透明度压暗的问题。",
-  "size": 232404,
+  "versionCode": 133,
+  "versionName": "3.19.24",
+  "url": "https://aka.doubaocdn.com/s/1Nar9Dx8dw",
+  "notes": "优化播放页歌词与背景融合，弱化制作信息并增强当前歌词；恢复圆形按键和控制台的液态玻璃高光、描边与投影。",
+  "size": 236500,
   "publishedAt": "2027-01-01"
 }
