@@ -1,6 +1,6 @@
 {
-  "versionCode": 153,
-  "versionName": "3.19.44",
-  "url": "https://aka.doubaocdn.com/s/ETUVJduoFN",
-  "notes": "搜索改为一次性收齐各音源再统一返回（7.5s 预算内等齐，超时取消，彻底取消后台补歌插队与已补入提示）；去重前跨源歌手票数 + 多源身份合并 + VIP/专辑信号增强原唱正版优先；搜索页移除上一页/下一页，整列表一滑到底。"
+  "versionCode": 154,
+  "versionName": "3.19.45",
+  "url": "https://aka.doubaocdn.com/s/XUAh9ugxmU",
+  "notes": "取消迷你播放控制条与播放页底部控制面板跟随封面染色，两处控制栏固定使用默认深灰液态玻璃质感；播放页背景封面虚化保持不变。"
 }
