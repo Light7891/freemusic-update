@@ -1,8 +1,8 @@
 {
-  "versionCode": 134,
-  "versionName": "3.19.25",
-  "url": "https://aka.doubaocdn.com/s/2PUnQ5nkX0",
-  "notes": "修复取址时被歌词和文件探测拖慢的问题；临时缓存改为开启后缓存稳定播放的歌曲；优化设置项高度与说明，新增作者邮箱，协议需滑到底后勾选，并可在设置中再次查看。",
+  "versionCode": 135,
+  "versionName": "3.19.26",
+  "url": "https://aka.doubaocdn.com/s/ObzgTD9V4l",
+  "notes": "修正“关于作者”信息层级：联系邮箱和用户协议入口收入关于作者页，协议名称使用蓝色可点击样式；设置首页不再单独展示这两项。",
   "size": 236500,
   "publishedAt": "2027-01-01"
 }
