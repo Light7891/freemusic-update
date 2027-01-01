@@ -1,9 +1,9 @@
 {
-  "versionCode": 141,
-  "versionName": "3.19.32",
-  "url": "https://aka.doubaocdn.com/s/bezWoRfkr8",
-  "notes": "修复排行榜第 10 首之后只播 30~45 秒试听片段：网易取址与 Meting 镜像的试听残片在取址阶段就被拦掉，会员歌自动走完整音源；榜单补齐完整时长，试听守卫真正生效。",
-  "size": 236500,
-  "sha256": "a9b5291266923d7d6913119dc0fc0119f3bd5482ed1870e98c9d2f6cc18d6100",
+  "versionCode": 142,
+  "versionName": "3.19.33",
+  "url": "https://aka.doubaocdn.com/s/peIq6T79HG",
+  "notes": "修复企鹅源不可用：搜索走智能联想兜底，播放优先 QQ 官方直链、歌词直取；VIP 独家歌曲仍受版权限制，不会误播试听片段。",
+  "size": 240596,
+  "sha256": "00169a71c382dbd6f8806569a55f250f6ac1684c47dcb95d3be1936fe1bc55e3",
   "publishedAt": "2027-01-01"
 }
