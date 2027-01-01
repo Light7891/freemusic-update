@@ -1,6 +1,6 @@
 {
-  "versionCode": 154,
-  "versionName": "3.19.45",
-  "url": "https://aka.doubaocdn.com/s/XUAh9ugxmU",
-  "notes": "取消迷你播放控制条与播放页底部控制面板跟随封面染色，两处控制栏固定使用默认深灰液态玻璃质感；播放页背景封面虚化保持不变。"
+  "versionCode": 155,
+  "versionName": "3.19.46",
+  "url": "https://aka.doubaocdn.com/s/vpRxr03w15",
+  "notes": "真正修复控制栏仍随封面变色：去掉控制栏底层的 Frost 封面模糊磨砂透底（之前 85% 透明度铺底导致透出封面绿/红色），改用 100% 不透明固定深灰渐变并保留玻璃高光镜面边；迷你控制条同步固定。播放页背景封面虚化不变。"
 }
